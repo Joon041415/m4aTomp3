@@ -8,7 +8,7 @@ import imageio_ffmpeg
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()  # 바이너리 경로 직접 획득
 
 def convert_one(src: Path, dst_dir: Path):
-    dst = dst_dir / src.with_suffix(".mp4").name
+    dst = dst_dir / src.with_suffix(".mp3").name
     cmd = [
         FFMPEG, "-y",
         "-i", str(src),
