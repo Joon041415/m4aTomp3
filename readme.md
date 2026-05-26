@@ -50,7 +50,18 @@ python m4amp3.py
 ## 라이선스
 본 소프트웨어는 **MIT License** 로 배포됩니다.
 
+### 사용 라이브러리 라이선스
+| 라이브러리 | 라이선스 | 고지 |
+|-----------|---------|------|
+|Python | PSF License | Copyright © Python Software Foundation
+|Tkinter | PSF License | Included with Python Standard Library
+|FFmpeg | GPL/LGPL | Copyright © FFmpeg Developers
+|imageio-ffmpeg | BSD 2-Clause License | Copyright © imageio contributors
+|imageio | BSD 2-Clause License | Copyright © imageio contributors
 ---
+This software uses FFmpeg licensed under GPL/LGPL.
+FFmpeg © FFmpeg Developers
+https://ffmpeg.org/
 
 ## 연락처
 
