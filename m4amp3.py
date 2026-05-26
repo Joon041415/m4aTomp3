@@ -163,9 +163,16 @@ footer.grid(row=6, column=0, columnspan=3, pady=(0, 10))
 email_label = tk.Label(
     footer,
     text="Email: lotus031315@gmail.com",
-    fg="gray"
+    fg="blue",
+    cursor="hand2"
 )
+
 email_label.pack()
+
+email_label.bind(
+    "<Button-1>",
+    lambda e: webbrowser.open("mailto:lotus031315@gmail.com")
+)
 
 portfolio_label = tk.Label(
     footer,
