@@ -13,7 +13,7 @@ def convert_one(src: Path, dst_dir: Path):
         FFMPEG, "-y",
         "-i", str(src),
         "-vn",
-        "-acodec", "aac",
+        "-acodec", "libmp3lame",
         "-b:a", "192k",
         str(dst)
     ]
@@ -78,7 +78,7 @@ def run_batch(src_var, dst_var, recursive_var, workers_var, bar, btn, lbl, txt):
                     root.after(0, log, txt, f"[완료] {d.name}")
                 else:
                     fail += 1
-                    root.after(0, log, txt, f"[오류] {futs[fut].name}: {err[:80]}")
+                    root.after(0, log, txt, f"[오류] {futs[fut].name}: {err}")
 
                 root.after(0, bar.config, {"value": done})
                 root.after(0, lbl.config, {"text": f"{done} / {total}"})
